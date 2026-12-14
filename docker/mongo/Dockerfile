@@ -1,4 +1,4 @@
-FROM mongo:8.0.38@sha256:9441accde1ef1963cd2c03f8b375d0e68fd0eec1ee087fb5735a4a688023e4f4
+FROM mongo:8.0.40@sha256:a41c17abd625b1417858c7c316906cf295f219a8d2fa19340b96be04b3233908
 
 LABEL maintainer="Aleksandar Trenchevski <atrenchevski@gmail.com>"
 
